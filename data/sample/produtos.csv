@@ -1,0 +1,7 @@
+sku,descricao,categoria,custo_unitario,preco_tabela,ativo
+SKU001,Arroz Tipo 1 5kg,Mercearia,21.50,27.90,true
+SKU002,Feijão Carioca 1kg,Mercearia,6.20,8.99,true
+SKU003,Leite Integral 1L,Laticínios,3.40,4.89,true
+SKU004,Café Torrado 500g,Bebidas,14.80,21.50,true
+SKU005,Detergente Neutro,Limpeza,1.50,2.79,false
+SKU006,Sabão em Pó 1kg,Limpeza,9.90,14.50,true
