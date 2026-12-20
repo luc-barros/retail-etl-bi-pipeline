@@ -14,6 +14,6 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install dependencies
-        run: pip install pytest python-dotenv
+        run: pip install "psycopg[binary]" python-dotenv pytest
       - name: Run unit tests
         run: pytest -q
